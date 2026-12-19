@@ -1,0 +1,24 @@
+# Copy to your private configuration and replace every <...> placeholder.
+# Copie para sua configuração privada e troque cada placeholder <...>.
+owner:
+  goal: "<goal / objetivo>"
+  language: "<en or pt-BR>"
+approval:
+  spend_any_amount: owner_decision
+  commercial_or_sensitive: owner_decision
+  publish_or_send_in_owner_name: exact_item_approval
+  delete_or_cancel: exact_item_approval
+state:
+  ledger_path: "<private ledger path>"
+  verify_by_reading_back: true
+  declare_not_checked: true
+method:
+  project: ""<large project name>""
+  final_goal: ""<final result in one checkable sentence>""
+  source_plan: ""<where the complete itemized plan lives>""
+  board: ""<space, page or living document holding the checklist>""
+  how_to_authorize: ""<click | checkmark | written decision field>""
+  scarce_resource: ""<tokens | owner time | money>  # estimated per item, labeled as estimate""
+  routines: ""<list with rhythm and batch-report channel>""
+  maintenance_rate_criterion: ""<objective criterion, e.g. N stable weeks without a platform block>""
+  permanent_exceptions: "["spending any amount", "commercial/proposal/sensitive"]  # visible on the board, owner decision item by item"
